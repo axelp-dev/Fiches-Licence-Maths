@@ -40,5 +40,30 @@ make
 ```bash 
 make clean
 make cleanall # Supprime aussi le main.pdf
-````
+```
 
+## 📁 Organisation du dépôt
+
+```text 
+.
+├── Makefile              # Automatisation des compilations
+├── main.tex              # Document maître incluant tous les modules
+├── main.pdf              # Version compilée complète
+├── intro.tex             # Avant-propos
+├── titlepage.tex         # Page de garde
+├── images/               # Schémas TikZ exportés et illustrations
+└── subjects/             # Découpage modulaire par unité d'enseignement
+    ├── Algebre-Lineaire/
+    ├── Algebre-Structures/
+    ├── Analyse/
+    ├── Graphes-Theorie-Langages/
+    ├── Probas-Stats/
+    ├── RE/
+    └── Topologie/
+```
+
+---
+
+## 📝 Licence & Contribution
+
+Ces notes sont mises à disposition pour un usage d'étude et de révision personnelle. Si vous relevez une coquille, une erreur de frappe ou une démonstration incomplète, n'hésitez pas à ouvrir une Issue ou à soumettre une Pull Request.
