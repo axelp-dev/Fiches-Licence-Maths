@@ -1,0 +1,10 @@
+/**/*.aux 
+*.fls 
+*.log 
+*.mtc*
+*.out 
+*.maf
+*.fdb*
+*.thm
+*.toc
+.DS_Store
