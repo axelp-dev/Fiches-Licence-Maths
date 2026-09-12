@@ -7,4 +7,5 @@
 *.fdb*
 *.thm
 *.toc
+*.synctex*
 .DS_Store
